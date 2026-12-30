@@ -12,12 +12,10 @@ import Contact from './pages/Contact'
 import FAQ from './pages/FAQ'
 import ProductDetail from './pages/ProductDetail'
 import RosesShop from './pages/RosesShop'
-import Checkout from './pages/Checkout'
+import AccountPreview, { PreviewCheckout } from './pages/AccountPreview'
 import Login from './pages/Login'
 import Signup from './pages/Signup'
 import Account from './pages/Account'
-import Subscribe from './pages/Subscribe'
-import SubscribeSuccess from './pages/SubscribeSuccess'
 import './App.css'
 
 function App() {
@@ -38,12 +36,13 @@ function App() {
                 <Route path="/shop" element={<Shop />} />
                 <Route path="/shop/roses" element={<RosesShop />} />
                 <Route path="/product/:id" element={<ProductDetail />} />
-                <Route path="/checkout" element={<Checkout />} />
-                <Route path="/subscribe" element={<Subscribe />} />
-                <Route path="/subscribe/success" element={<SubscribeSuccess />} />
+                <Route path="/checkout" element={<PreviewCheckout />} />
+                <Route path="/subscribe" element={<PreviewCheckout />} />
+                <Route path="/subscribe/success" element={<PreviewCheckout />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/signup" element={<Signup />} />
                 <Route path="/account" element={<Account />} />
+                <Route path="/account-preview" element={<AccountPreview />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/faq" element={<FAQ />} />

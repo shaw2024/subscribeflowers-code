@@ -37,6 +37,9 @@ const Header = () => {
             <Link to="/faq" onClick={closeMenu}>FAQ</Link>
           </li>
           <li>
+            <Link to="/account-preview" onClick={closeMenu}>Account Preview</Link>
+          </li>
+          <li>
             <Link to="/contact" onClick={closeMenu}>Contact</Link>
           </li>
         </ul>
